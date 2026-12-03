@@ -76,6 +76,7 @@ aliases:
 - [[Flujo Interno - Evolution Webhook Service]]
 - [[Checklist de Pruebas del Webhook]]
 - [[Setup Local - Como levantar el proyecto]]
+- [[Guia de estudio Backend Developer y entrevistas]]
 - [[Flujo de Trabajo ChatGPT Work Codex GitHub]]
 
 ## Diagramas
